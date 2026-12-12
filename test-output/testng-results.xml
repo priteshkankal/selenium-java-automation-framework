@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-12T15:49:43 IST" name="SauceDemo Automation Suite" finished-at="2026-12-12T15:50:13 IST" duration-ms="29963">
+    <groups>
+    </groups>
+    <test started-at="2026-12-12T15:49:43 IST" name="Regression Tests" finished-at="2026-12-12T15:50:13 IST" duration-ms="29963">
+      <class name="com.pritesh.automation.tests.LoginTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.pritesh.automation.tests.LoginTests@e056f20]" started-at="2026-12-12T15:49:44 IST" name="setUp" finished-at="2026-12-12T15:49:49 IST" duration-ms="5253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidPasswordShouldShowError()[pri:0, instance:com.pritesh.automation.tests.LoginTests@e056f20]" started-at="2026-12-12T15:49:49 IST" name="invalidPasswordShouldShowError" description="Verify login error for an invalid password" finished-at="2026-12-12T15:49:50 IST" duration-ms="851" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidPasswordShouldShowError -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.pritesh.automation.tests.LoginTests@e056f20]" started-at="2026-12-12T15:49:50 IST" name="tearDown" finished-at="2026-12-12T15:49:50 IST" duration-ms="761" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidPasswordShouldShowError status=SUCCESS method=LoginTests.invalidPasswordShouldShowError()[pri:0, instance:com.pritesh.automation.tests.LoginTests@e056f20] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.pritesh.automation.tests.LoginTests@e056f20]" started-at="2026-12-12T15:49:50 IST" name="setUp" finished-at="2026-12-12T15:49:54 IST" duration-ms="4095" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="lockedOutUserShouldShowError()[pri:0, instance:com.pritesh.automation.tests.LoginTests@e056f20]" started-at="2026-12-12T15:49:54 IST" name="lockedOutUserShouldShowError" description="Verify locked-out user cannot log in" finished-at="2026-12-12T15:49:55 IST" duration-ms="584" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lockedOutUserShouldShowError -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.pritesh.automation.tests.LoginTests@e056f20]" started-at="2026-12-12T15:49:55 IST" name="tearDown" finished-at="2026-12-12T15:49:56 IST" duration-ms="563" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=lockedOutUserShouldShowError status=SUCCESS method=LoginTests.lockedOutUserShouldShowError()[pri:0, instance:com.pritesh.automation.tests.LoginTests@e056f20] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.pritesh.automation.tests.LoginTests@e056f20]" started-at="2026-12-12T15:49:56 IST" name="setUp" finished-at="2026-12-12T15:49:59 IST" duration-ms="3522" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validLoginShouldOpenInventoryPage()[pri:0, instance:com.pritesh.automation.tests.LoginTests@e056f20]" started-at="2026-12-12T15:49:59 IST" name="validLoginShouldOpenInventoryPage" description="Verify login with valid credentials" finished-at="2026-12-12T15:50:00 IST" duration-ms="903" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginShouldOpenInventoryPage -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.pritesh.automation.tests.LoginTests@e056f20]" started-at="2026-12-12T15:50:00 IST" name="tearDown" finished-at="2026-12-12T15:50:01 IST" duration-ms="795" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validLoginShouldOpenInventoryPage status=SUCCESS method=LoginTests.validLoginShouldOpenInventoryPage()[pri:0, instance:com.pritesh.automation.tests.LoginTests@e056f20] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.pritesh.automation.tests.LoginTests -->
+      <class name="com.pritesh.automation.tests.InventoryTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.pritesh.automation.tests.InventoryTests@3427b02d]" started-at="2026-12-12T15:50:01 IST" name="setUp" finished-at="2026-12-12T15:50:05 IST" duration-ms="4088" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="inventoryShouldDisplaySixProducts()[pri:0, instance:com.pritesh.automation.tests.InventoryTests@3427b02d]" started-at="2026-12-12T15:50:05 IST" name="inventoryShouldDisplaySixProducts" description="Verify inventory page displays six products" finished-at="2026-12-12T15:50:06 IST" duration-ms="993" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- inventoryShouldDisplaySixProducts -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.pritesh.automation.tests.InventoryTests@3427b02d]" started-at="2026-12-12T15:50:06 IST" name="tearDown" finished-at="2026-12-12T15:50:07 IST" duration-ms="578" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=inventoryShouldDisplaySixProducts status=SUCCESS method=InventoryTests.inventoryShouldDisplaySixProducts()[pri:0, instance:com.pritesh.automation.tests.InventoryTests@3427b02d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.pritesh.automation.tests.InventoryTests@3427b02d]" started-at="2026-12-12T15:50:07 IST" name="setUp" finished-at="2026-12-12T15:50:11 IST" duration-ms="4614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="userShouldBeAbleToLogout()[pri:0, instance:com.pritesh.automation.tests.InventoryTests@3427b02d]" started-at="2026-12-12T15:50:11 IST" name="userShouldBeAbleToLogout" description="Verify user can log out" finished-at="2026-12-12T15:50:13 IST" duration-ms="1627" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userShouldBeAbleToLogout -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.pritesh.automation.tests.InventoryTests@3427b02d]" started-at="2026-12-12T15:50:13 IST" name="tearDown" finished-at="2026-12-12T15:50:13 IST" duration-ms="594" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=userShouldBeAbleToLogout status=SUCCESS method=InventoryTests.userShouldBeAbleToLogout()[pri:0, instance:com.pritesh.automation.tests.InventoryTests@3427b02d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.pritesh.automation.tests.InventoryTests -->
+    </test> <!-- Regression Tests -->
+  </suite> <!-- SauceDemo Automation Suite -->
+</testng-results>
