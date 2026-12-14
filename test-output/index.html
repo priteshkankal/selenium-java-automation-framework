@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-SauceDemo_Automation_Suite" class="navigator-link">
-              <span class="suite-name border-passed">SauceDemo Automation Suite</span>
+              <span class="suite-name border-failed">SauceDemo Automation Suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -92,7 +92,21 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">5 methods,   5 passed</span>
+                    <span class="method-stats">5 methods, 1 failed,   4 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-SauceDemo_Automation_Suite" class="hide-methods failed suite-SauceDemo_Automation_Suite"> (hide)</a> <!-- hide-methods failed suite-SauceDemo_Automation_Suite -->
+                      <a href="#" panel-name="suite-SauceDemo_Automation_Suite" class="show-methods failed suite-SauceDemo_Automation_Suite"> (show)</a> <!-- show-methods failed suite-SauceDemo_Automation_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-SauceDemo_Automation_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.pritesh.automation.tests.InventoryTests" class="method navigator-link" hash-for-method="userShouldBeAbleToLogout">userShouldBeAbleToLogout</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-SauceDemo_Automation_Suite -->
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -118,11 +132,6 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.pritesh.automation.tests.InventoryTests" class="method navigator-link" hash-for-method="userShouldBeAbleToLogout">userShouldBeAbleToLogout</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-SauceDemo_Automation_Suite" title="com.pritesh.automation.tests.LoginTests" class="method navigator-link" hash-for-method="validLoginShouldOpenInventoryPage">validLoginShouldOpenInventoryPage</a> <!-- method navigator-link -->
                       </span>
                       <br/>
@@ -138,6 +147,37 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-SauceDemo_Automation_Suite" class="panel SauceDemo_Automation_Suite">
+          <div class="suite-SauceDemo_Automation_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.pritesh.automation.tests.InventoryTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="userShouldBeAbleToLogout">
+                  </a> <!-- userShouldBeAbleToLogout -->
+                  <span class="method-name">userShouldBeAbleToLogout</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.id: logout_sidebar_link (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.27.0&apos;, revision: &apos;d6e718d134&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;26.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.108, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: C:\Users\WINDOW~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56753}, goog:processID: 20272, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56753/devtoo..., se:cdpVersion: 158.0.8127.108, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1c8d62f4c7f761896c6bab742e4f64ac
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at com.pritesh.automation.pages.BasePage.click(BasePage.java:28)
+	at com.pritesh.automation.pages.InventoryPage.logout(InventoryPage.java:28)
+	at com.pritesh.automation.tests.InventoryTests.userShouldBeAbleToLogout(InventoryTests.java:28)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Verify user can log out)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-SauceDemo_Automation_Suite-class-failed -->
           <div class="suite-SauceDemo_Automation_Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -186,15 +226,6 @@
                   <span class="method-name">inventoryShouldDisplaySixProducts</span>
                   <em>
 (Verify inventory page displays six products)                  </em>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="userShouldBeAbleToLogout">
-                  </a> <!-- userShouldBeAbleToLogout -->
-                  <span class="method-name">userShouldBeAbleToLogout</span>
-                  <em>
-(Verify user can log out)                  </em>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -256,28 +287,28 @@ data.addRows(5);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'userShouldBeAbleToLogout')
 data.setCell(0, 2, 'com.pritesh.automation.tests.InventoryTests')
-data.setCell(0, 3, 1627);
+data.setCell(0, 3, 11365);
 data.setCell(1, 0, 1)
 data.setCell(1, 1, 'inventoryShouldDisplaySixProducts')
 data.setCell(1, 2, 'com.pritesh.automation.tests.InventoryTests')
-data.setCell(1, 3, 993);
+data.setCell(1, 3, 1021);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'validLoginShouldOpenInventoryPage')
+data.setCell(2, 1, 'lockedOutUserShouldShowError')
 data.setCell(2, 2, 'com.pritesh.automation.tests.LoginTests')
-data.setCell(2, 3, 903);
+data.setCell(2, 3, 990);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'invalidPasswordShouldShowError')
+data.setCell(3, 1, 'validLoginShouldOpenInventoryPage')
 data.setCell(3, 2, 'com.pritesh.automation.tests.LoginTests')
-data.setCell(3, 3, 851);
+data.setCell(3, 3, 919);
 data.setCell(4, 0, 4)
-data.setCell(4, 1, 'lockedOutUserShouldShowError')
+data.setCell(4, 1, 'invalidPasswordShouldShowError')
 data.setCell(4, 2, 'com.pritesh.automation.tests.LoginTests')
-data.setCell(4, 3, 584);
+data.setCell(4, 3, 871);
 window.suiteTableData['SauceDemo_Automation_Suite']= { tableData: data, tableDiv: 'times-div-SauceDemo_Automation_Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 4 seconds</span>
+              <span class="suite-total-time">Total running time: 15 seconds</span>
               <div id="times-div-SauceDemo_Automation_Suite">
               </div> <!-- times-div-SauceDemo_Automation_Suite -->
             </div> <!-- times-div -->
@@ -310,62 +341,64 @@ return data;
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">invalidPasswordShouldShowError</span>
-                <span class="method-start">5258 ms</span>
+                <span class="method-start">10010 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown([TestResult name=invalidPasswordShouldShowError status=SUCCESS method=LoginTests.invalidPasswordShou...)</span>
-                <span class="method-start">6114 ms</span>
+                <span class="method-start">10887 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">6877 ms</span>
+                <span class="method-start">11476 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">lockedOutUserShouldShowError</span>
-                <span class="method-start">10973 ms</span>
+                <span class="method-start">16725 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown([TestResult name=lockedOutUserShouldShowError status=SUCCESS method=LoginTests.lockedOutUserShouldSh...)</span>
-                <span class="method-start">11559 ms</span>
+                <span class="method-start">17732 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">12124 ms</span>
+                <span class="method-start">18307 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">validLoginShouldOpenInventoryPage</span>
-                <span class="method-start">15646 ms</span>
+                <span class="method-start">22540 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown([TestResult name=validLoginShouldOpenInventoryPage status=SUCCESS method=LoginTests.validLoginShould...)</span>
-                <span class="method-start">16557 ms</span>
+                <span class="method-start">23465 ms</span>
               </div> <!-- configuration-method after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.pritesh.automation.tests.InventoryTests</div> <!-- chronological-class-name -->
               <div class="configuration-method before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">17357 ms</span>
+                <span class="method-start">24010 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <span class="method-name">inventoryShouldDisplaySixProducts</span>
-                <span class="method-start">21446 ms</span>
+                <span class="method-start">27041 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown([TestResult name=inventoryShouldDisplaySixProducts status=SUCCESS method=InventoryTests.inventorySho...)</span>
-                <span class="method-start">22441 ms</span>
+                <span class="method-start">28077 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-method before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">23021 ms</span>
+                <span class="method-start">28758 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
+                <img src="failed.png">
+                </img>
                 <span class="method-name">userShouldBeAbleToLogout</span>
-                <span class="method-start">27635 ms</span>
+                <span class="method-start">32005 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
-                <span class="method-name">tearDown([TestResult name=userShouldBeAbleToLogout status=SUCCESS method=InventoryTests.userShouldBeAbleToLog...)</span>
-                <span class="method-start">29265 ms</span>
+                <span class="method-name">tearDown([TestResult name=userShouldBeAbleToLogout status=FAILURE method=InventoryTests.userShouldBeAbleToLog...)</span>
+                <span class="method-start">43385 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
